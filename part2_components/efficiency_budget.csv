@@ -1,0 +1,9 @@
+element,position,loss_dB,transmission,cumulative
+pump_filter,before amplifier,0.150,0.9661,0.9661
+mmi_1,before amplifier,0.100,0.9772,0.9441
+waveguide_arm,before amplifier,0.100,0.9772,0.9226
+mmi_2,before amplifier,0.100,0.9772,0.9016
+amp_ring_input,before amplifier,0.200,0.9550,0.8610
+pump_filter_2,after amplifier,0.150,0.9661,0.8318
+edge_coupler,after amplifier,1.000,0.7943,0.6607
+detector_qe,after amplifier,0.223,0.9500,0.6277
